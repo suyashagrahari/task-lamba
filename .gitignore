@@ -1,0 +1,39 @@
+# Python environment
+.venv/
+env/
+venv/
+ENV/
+bin/
+lib/
+include/
+share/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Databases
+*.db
+*.sqlite3
+*.sqlite
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# FastAPI/Uploads
+# Assuming your settings.uploads_dir points here
+uploads/
+temp/
+
+# IDEs
+.vscode/
+.idea/
